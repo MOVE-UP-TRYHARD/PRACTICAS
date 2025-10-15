@@ -1,0 +1,299 @@
+* {
+ font-family: 'Young',Serif; /* Reemplazar con la tipografía deseada */
+}
+
+body {
+     
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    padding-bottom: 60px;
+}
+
+.navbar {
+    background: linear-gradient(135deg, var(--primary-color), #ffffffff);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 1rem;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-nav {
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-nav {
+    background-color: #6cca69ff;
+    color: black;
+}
+
+.btn-primary-nav:hover {
+    background-color: #c1ccbfff;
+    color: var(--accent-color);
+}
+
+.btn-outline-nav {
+    background-color: #3aabecff;
+    color: black;
+}
+
+/*colores del boton */
+
+.btn-outline-nav:hover {
+    background-color: #ddd;
+    color: var(--accent-color);
+}
+
+.page-header {
+    background: linear-gradient(135deg, var(--primary-color), #ffffffff);
+    color: black;
+    padding: 2.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.product-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    background: white;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.product-status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.status-brown {
+    background-color: #8d5b4c;
+    color: white;
+}
+
+.status-green {
+    background-color: #e67c7cff;
+    color: white;
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #ddd, transparent);
+    margin: 2rem 0;
+}
+
+/* Footer */
+.brand-footer {
+    padding: 1.5rem 0; 
+    text-align: center;
+}
+
+.logo {
+    height: 60px;
+    margin-right: 70px;
+}
+
+
+.brand-name {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-buttons {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .navbar-collapse {
+        padding: 10px 0;
+    }
+}
+
+.view-options .btn {
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+}
+
+.view-options .btn.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+#showAllButton {
+    border-radius: 20px;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+#showAllButton:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.alphabet-dropdown {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.alphabet-item {
+    padding: 0.5rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.alphabet-item:hover {
+    background-color: #f8f9fa;
+    color: var(--primary-color);
+}
+
+.page-header {
+    background: linear-gradient(to left, #14b8a6, #0891b2, #1d4ed8);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 50px 0;
+    margin-bottom: 50px;
+}
+
+.mi-boton {
+    background-color: #c5c7c5ff;
+    /* Un verde más amigable */
+    color: var(--dark-color);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 20px;
+    /* Añade un poco de espacio superior */
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+
+.page-header h1 {
+    font-weight: 900;
+}
+
+.lead {
+    font-size: 3.25rem;
+    font-weight: 600;
+}
+
+.section-title {
+    color: var(--secondary-color);
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.mission-vision-box {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    color: var(--dark-color);
+    text-align: justify;
+}
+
+.mission-vision-image {
+    /* Haz que la imagen ocupe todo el ancho disponible en su columna */
+    width: 100%;
+    /* Mantiene la proporción de la imagen y evita que se distorsione */
+    height: auto;
+    /* Opcional: Borde redondeado para que se vea más moderno */
+    border-radius: 10px;
+    /* Asegura que la imagen siempre llene el espacio sin perder calidad */
+    object-fit: cover;
+}
+
+/* Contenedor principal que aloja la imagen de fondo y los textos */
+.mission-vision-container {
+    /* RUTA: Usa asset() para la ruta de la imagen si estás en Laravel */
+    background-image: url("../../public/image/mariposa.jpg");
+    background-size: cover;
+    /* Asegura que la imagen cubra todo el espacio */
+    background-position: center;
+    /* Centra la imagen */
+    background-attachment: fixed;
+    /* Opcional: Para un efecto parallax ligero */
+
+    /* Agrega un color oscuro y transparencia para que el texto blanco se lea mejor */
+    background-color: rgba(50, 50, 50, 0.7);
+    /* Gris oscuro semi-transparente */
+    background-blend-mode: multiply;
+    /* Combina el color con la imagen */
+
+    color: white;
+    /* Color de texto blanco para todo el contenido */
+    padding: 60px 0;
+    /* Espaciado superior e inferior dentro de la caja */
+    display: flex;
+    /* **Usa Flexbox** para alinear el contenido de las dos columnas */
+    flex-wrap: wrap;
+    /* Permite que las columnas se apilen en móviles */
+    border-radius: 15px;
+    /* Bordes redondeados para un look más suave */
+}
+
+/* Estilos de los títulos */
+.box-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    /* Opción: puedes poner los títulos centrados o a la izquierda */
+    text-align: center;
+}
+
+/* Estilos para el texto */
+.text-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: center;
+    /* Centra el texto de Misión/Visión */
+    padding: 0 15px;
+    /* Pequeño margen horizontal */
+}
+
+/* Estilos para las cajas individuales (Misión y Visión) */
+/* Estilo para el título de la columna izquierda */
+.feature-title {
+    /* Mantiene las letras en mayúsculas como en tu imagen */
+    text-transform: uppercase;
+    /* Ajusta el tamaño para que sea un título impactante */
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* Negrita */
+    line-height: 1.2;
+    /* Espaciado entre líneas */
+    color: #333;
+    /* Un color oscuro para el texto */
+    text-align: center;
+}
+
+.content-box {
+    text-align: justify;
+}

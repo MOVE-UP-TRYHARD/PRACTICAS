@@ -1,0 +1,109 @@
+.page-header {
+    /* Usamos un degradado similar al de tu página de inicio */
+    background: linear-gradient(to left, #14b8a6, #0891b2, #1d4ed8);
+    color: white;
+    padding: 50px 0;
+    margin-bottom: 50px;
+    text-align: center; /* ¡Esto centra el contenido! */
+}
+
+.lead {
+    font-size: 3.25rem;
+    font-weight: 600;
+}
+
+.navbar {
+    background-color: transparent !important;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* 3. Estilos del Logo */
+.navbar-brand .logo {
+    max-height: 45px; 
+    width: auto;
+}
+
+/* 4. Contenedor principal de la Navbar (SOLUCIÓN DE DISTRIBUCIÓN) */
+/* La propiedad 'justify-content: space-between' hace el trabajo principal. */
+.navbar-expand-lg .container {
+    display: flex;
+    justify-content: space-between; /* Mantiene el primer elemento a la izq y el último a la der */
+    align-items: center;
+    /* Necesitas asegurar que los elementos estén en este orden en el HTML: 
+       1. Logo o Back Button
+       2. Menú Colapsable (que contendrá los botones de acción)
+    */
+}
+
+/* --- ESTILOS PARA CADA TARJETA DE ORDEN --- */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat( 3, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.orden-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 2px solid #14b8a6;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.orden-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+
+.image-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.image-container img {
+    max-width: 120px;
+    max-height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-content {
+    text-align: center;
+}
+
+.orden-nombre {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+
+.orden-ejemplos {
+    font-size: 1rem;
+    color: #555;
+}
+
+.introduccion-ordenes {
+    font-size: 1.15rem;
+    color: #555;
+    text-align: justify;
+}
+
+.btn-outline-nuevo:hover {
+    background-color: #2d4373; /* Azul ligeramente más oscuro al pasar el ratón */
+    transform: translateY(-1px); /* Pequeño efecto de levantamiento */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.orden-link-wrapper {
+    text-decoration: none; /* Quitamos el subrayado */
+    color: inherit; /* Heredamos el color del texto para que no sea azul */
+    display: block; /* Hacemos que ocupe todo el ancho de su columna */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}

@@ -1,0 +1,232 @@
+:root {
+    /* Variables de color para fácil mantenimiento */
+    --color-primary-dark: #1579eb; /* Azul muy oscuro */
+    --color-primary-light: #008cff; /* Azul claro/medio para degradado */
+    --color-gradient-start: #0248b1; /* Degradado oscuro */
+    --color-gradient-end: #000000; /* Degradado claro */
+    --color-button: #003a70; /* Verde, similar al botón en la imagen */
+    --color-text-light: #ffffff;
+    --color-text-dark: #333;
+}
+
+/* Estilos de Reinicio Básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Young Serif", serif; /* Reemplazar con la tipografía deseada */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0; /* Fondo general sutil */
+}
+
+.container {
+    display: flex;
+    width: 80%;
+    max-width: 1200px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden; /* Importante para que los bordes se vean bien */
+}
+
+/* --- Panel de Información (Izquierda) --- */
+.info-panel {
+    flex: 1; /* Ocupa la mitad del espacio en escritorio */
+    /* La imagen de fondo se combina con el degradado */
+    background-image: url("../../public/image/fondo.jpg");
+    background-size: cover; /* Para que la imagen cubra todo el panel */
+    background-position: center; /* Centra la imagen */
+
+    color: var(--color-text-light);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Las mariposas y el campo se harían con imágenes de fondo o pseudo-elementos */
+}
+
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 250px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* --- Panel de Login (Derecha) --- */
+.login-panel {
+    flex: 1; /* Ocupa la otra mitad del espacio en escritorio */
+    background-color: var(--color-text-light);
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-container {
+    max-width: 350px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.logo-login {
+    max-width: 350px; /* Ajusta el tamaño del logo en el login */
+    display: block;
+    margin: 0 auto 20px; /* Centra el logo y le da espacio abajo */
+}
+
+.welcome {
+    font-size: 1.8rem;
+    color: var(--color-text-dark);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #2f8d26;
+    border-radius: 20px; /* Borde redondeado */
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--color-gradient-end);
+    outline: none;
+}
+
+.sr-only {
+    /* Ocultar labels visualmente pero mantenerlas para accesibilidad */
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    color: var(--color-text-dark);
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    margin-top: 30px;
+}
+
+.login,
+.register {
+   display: block;
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto 20px auto;
+    padding: 12px 20px;
+    background-color: var(--color-button);
+    color: var(--color-text-light);
+    border: none;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center; /* Centra el botón horizontalmente */
+    margin-bottom: 20px;
+}
+
+.login:hover,
+.register:hover {
+    background-color: #4c6d92; /* Un poco más oscuro */
+}
+
+.switch-form {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+}
+
+.switch-form a {
+    color: var(--color-gradient-end);
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.branding {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #999;
+    margin-top: 30px;
+}
+
+.heart {
+    color: red;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 1px solid #c3e6cb;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 1px solid #f5c6cb;
+}
+
+/* --- Media Query para Responsividad (Dispositivos Móviles) --- */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        min-height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    /* Ocultar el panel de información en móviles, como se ve en la imagen */
+    .info-panel {
+        display: none;
+    }
+
+    .login-panel {
+        flex: 100%; /* Ocupa todo el ancho */
+        padding: 40px 20px;
+    }
+
+    .form-container {
+        max-width: none;
+    }
+}
